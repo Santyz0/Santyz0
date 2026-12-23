@@ -1,11 +1,23 @@
-# Olá, eu sou o Sandro Roberto 👋
+<h1 align="center">Sandro Roberto</h1>
 
-**Desenvolvedor Full Stack & Dados** | Estudante de Sistemas de Informação · Pernambuco, Brasil
+<h3 align="center">| <code>Full Stack &amp; Data Dev</code> |</h3>
 
-Construo aplicações web, APIs e integrações que transformam dados operacionais em sistemas reais no dia a dia — do backend em **Node.js / TypeScript / Python** ao banco de dados **PostgreSQL** e interfaces interativas.
+<p align="center">
+  <img src="./dog-coding.jpg" width="320" alt="Cachorro programando" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandro-roberto-a29572316/)
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandro.rob2005@gmail.com)
+<p align="center">
+  Estudante de <strong>Sistemas de Informação</strong> (Pernambuco, Brasil). Construo aplicações web, APIs e integrações que transformam dados operacionais em sistemas reais no dia a dia — do backend em <strong>Node.js / TypeScript / Python</strong> e <strong>PostgreSQL</strong> até interfaces interativas e testes automatizados.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sandro-roberto-a29572316/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sandro.rob2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 <details>
 <summary>🇺🇸 English version</summary>
@@ -54,8 +66,6 @@ I build web applications, APIs, and integrations that turn operational data into
 
 ### 🛠️ Stack Principal
 
-<img align="right" width="200" src="./dog-coding.jpg" alt="Cachorro programando" />
-
 - **Backend & APIs:** Node.js, TypeScript, JavaScript, Python, Express, Prisma
 - **Frontend:** React, Vite, HTML5, CSS3, Leaflet
 - **Banco de Dados:** PostgreSQL, SQLite, MySQL
@@ -64,8 +74,6 @@ I build web applications, APIs, and integrations that turn operational data into
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,react,vite,express,prisma,postgres,sqlite,cypress,git" alt="Stack principal" />
 </p>
-
-<br clear="right"/>
 
 ---
 
