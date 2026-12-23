@@ -1,41 +1,71 @@
+# Olá, eu sou o Sandro Roberto 👋
 
-### 🙋🏽‍♂️ Olá! Sou o Sandro Roberto, futuro desenvolvedor Python.
+**Desenvolvedor Full Stack & Dados** | Estudante de Sistemas de Informação · Pernambuco, Brasil
 
-##
+Construo aplicações web, APIs e integrações que transformam dados operacionais em sistemas reais no dia a dia — do backend em **Node.js / TypeScript / Python** ao banco de dados **PostgreSQL** e interfaces interativas.
 
- <h4> Iniciando a carreira dev com bastante curiosidade em diversas áreas, como: Banco de Dados, Segurança da Informação, IA, Machine Learning e Análise de Dados. </h4>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandro-roberto-a29572316/)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandro.rob2005@gmail.com)
 
-##
+<details>
+<summary>🇺🇸 English version</summary>
 
-### 🧑🏽 Contatos:
+<br>
 
-Email: sandro.rob2005@gmail.com <br>
-LinkedIn: https://www.linkedin.com/in/sandro-roberto-a29572316/
+**Full Stack & Data Developer** | Information Systems student · Pernambuco, Brazil
 
+I build web applications, APIs, and integrations that turn operational data into real-world systems — from **Node.js / TypeScript / Python** backends and **PostgreSQL** databases to interactive interfaces and automated tests.
 
-##
+### 🚀 Featured Projects
 
-### 💻 「 Tecnologias que ando estudando 」
+| Project | What it solves | Main Stack |
+| :--- | :--- | :--- |
+| **Fleet Operations Platform** *(in production · private repo)* | Unifies vehicle tracking, fuel cards, field productivity (service orders/contracts), time tracking, and parking into a single platform with interactive route maps, cost analysis, and role-based access. | Node.js, PostgreSQL, Leaflet, Python, REST APIs |
+| **[Chatbot-Testes-QA](https://github.com/Santyz0/Chatbot-Testes-QA)** | AI-powered chatbot (Groq) built with full automated test coverage (unit, integration, and E2E). | React, TypeScript, Vite, Express, SQLite, Vitest, Cypress |
+| **[CRUD-JiuJitsu](https://github.com/Santyz0/CRUD-JiuJitsu)** | Full-stack management system for a Jiu-Jitsu academy with relational database modeling. | TypeScript, Node.js, Prisma |
+| **[api-futebol](https://github.com/Santyz0/api-futebol)** | Automated sports data collection (web scraping) exposed through a REST API. | Python, Web Scraping, REST API |
 
-<div style="display: inline_block"><br/>
-  <img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img align="center" alt="python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img align="center" alt="js" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> 
-  <img align="center" alt="ts" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /><br/> <br/>
-  <img align="center" alt="sqlite" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img align="center" alt="node" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" /> 
-</div>
+### 🛠️ Tech Stack
 
-##
+- **Backend & APIs:** Node.js, TypeScript, JavaScript, Python, Express, Prisma
+- **Frontend:** React, Vite, HTML5, CSS3, Leaflet
+- **Databases:** PostgreSQL, SQLite, MySQL
+- **QA & Tools:** Vitest, Cypress, React Testing Library, Git, GitHub
 
-### 📚 「 Áreas que pretendo estudar 」
+### 🔎 Current Focus
 
-<div style="display: inline_block"><br/>
+- Evolving production API integrations and operational dashboards for field productivity and cost analysis
+- Open to opportunities in **Full Stack, Backend, or Data Development**
 
-  <img align="center" alt="java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img align="center" alt="mysql" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img align='center' alt='jest' src="https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white" />
-  <img align='center' alt='django' src='https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white' />
-  
-</div>
+</details>
+
+---
+
+### 🚀 Projetos em Destaque
+
+| Projeto | O que resolve | Stack principal |
+| :--- | :--- | :--- |
+| **Plataforma de Gestão de Frota** *(em produção · repo privado)* | Centraliza rastreamento veicular, abastecimento, produtividade em campo (OS/contratos), controle de ponto e estacionamento rotativo com mapas interativos, cálculo de custos e controle de acesso. | Node.js, PostgreSQL, Leaflet, Python, APIs REST |
+| **[Chatbot-Testes-QA](https://github.com/Santyz0/Chatbot-Testes-QA)** | Chatbot com IA (Groq) e cobertura completa de testes unitários, integração e E2E. | React, TypeScript, Vite, Express, SQLite, Vitest, Cypress |
+| **[CRUD-JiuJitsu](https://github.com/Santyz0/CRUD-JiuJitsu)** | Sistema full stack para gestão de academia de Jiu-Jitsu com modelagem relacional. | TypeScript, Node.js, Prisma |
+| **[api-futebol](https://github.com/Santyz0/api-futebol)** | Coleta automatizada (web scraping) e disponibilização de dados esportivos via API. | Python, Web Scraping, API REST |
+
+---
+
+### 🛠️ Stack Principal
+
+- **Backend & APIs:** Node.js, TypeScript, JavaScript, Python, Express, Prisma
+- **Frontend:** React, Vite, HTML5, CSS3, Leaflet
+- **Banco de Dados:** PostgreSQL, SQLite, MySQL
+- **Qualidade & Ferramentas:** Vitest, Cypress, React Testing Library, Git, GitHub
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,react,vite,express,prisma,postgres,sqlite,cypress,git" alt="Stack principal" />
+</p>
+
+---
+
+### 🔎 Foco Atual
+
+- Evolução de integrações em produção, automação de rotinas e análise de produtividade/custos
+- Aberto a oportunidades em **Áreas relacionadas a tecnologia em geral.**
