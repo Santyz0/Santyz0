@@ -54,6 +54,8 @@ I build web applications, APIs, and integrations that turn operational data into
 
 ### 🛠️ Stack Principal
 
+<img align="right" width="200" src="./dog-coding.jpg" alt="Cachorro programando" />
+
 - **Backend & APIs:** Node.js, TypeScript, JavaScript, Python, Express, Prisma
 - **Frontend:** React, Vite, HTML5, CSS3, Leaflet
 - **Banco de Dados:** PostgreSQL, SQLite, MySQL
@@ -63,9 +65,11 @@ I build web applications, APIs, and integrations that turn operational data into
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,react,vite,express,prisma,postgres,sqlite,cypress,git" alt="Stack principal" />
 </p>
 
+<br clear="right"/>
+
 ---
 
 ### 🔎 Foco Atual
 
 - Evolução de integrações em produção, automação de rotinas e análise de produtividade/custos
-- Aberto a oportunidades em **Áreas relacionadas a tecnologia em geral.**
+- Aberto a oportunidades em **Desenvolvimento Full Stack, Backend ou Dados**
